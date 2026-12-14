@@ -1,7 +1,7 @@
 {
   "name": "taste-extension",
   "version": "0.1.0",
-  "description": "Taste \u2014 a harness-layer preference learner for OMP: infers durable preferences from accept/reject/edit signals and auto-promotes implementer-class ones into managed skills, memory, guard rules, and approvals. Default-off, fail-open.",
+  "description": "Taste — a harness-layer preference learner for OMP: infers durable preferences from accept/reject/edit signals and auto-promotes implementer-class ones into managed skills, memory, guard rules, and approvals. Default-off, fail-open.",
   "type": "module",
   "license": "MIT",
   "author": "Navid Anjum Chowdhury",
@@ -51,7 +51,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^22.20.7",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
